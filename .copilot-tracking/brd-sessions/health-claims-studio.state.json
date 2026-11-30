@@ -1,0 +1,256 @@
+{
+  "brdFile": ".copilot-tracking/brd-sessions/health-claims-studio-brd.md",
+  "lastAccessed": "2026-11-30T06:52:31Z",
+  "currentPhase": "Discover",
+  "lifecycleStatus": "draft",
+  "version": "0.1.0",
+  "sessionName": "health-claims-studio",
+  "sessionContext": ".copilot-tracking/research/2026-11-30/health-claims-studio-session-context.md",
+  "outputMode": "concise-business-requirements-outline",
+  "disclaimerShownAt": "2026-11-30T06:46:57Z",
+  "phaseSkillsLoaded": [
+    "brd-author#discover"
+  ],
+  "brdToPrdHandoff": null,
+  "questionsAsked": [
+    "business-sponsor-and-brd-approver"
+  ],
+  "answeredQuestions": {
+    "business-sponsor-and-brd-approver": "skip"
+  },
+  "stakeholderOwnership": {
+    "businessSponsor": null,
+    "brdApprover": null,
+    "userDirection": "Skip identification; retain unassigned ownership without approval or waiver",
+    "powerInterestAssessment": "Not validated; stakeholder names and actual influence/interest are unknown"
+  },
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/2026-11-30/health-claims-studio-session-context.md",
+      "status": "analyzed",
+      "keyFindings": "Unique session, evidence boundary and output roots; older strategy/phase wording superseded by live requests",
+      "sha256": "df8b79541de178574fd4880e2c23b19cf40108bc5fbdb42c3c684ce2f3fb703d"
+    },
+    {
+      "file": "workshop/table2/project-context.md",
+      "status": "analyzed",
+      "keyFindings": "Leading BPaaS strategy, representative synthetic MVP, responsibility boundaries and unresolved commercial terms",
+      "sha256": "64a3758496f189b5e1fb17c524d2b607b7933cf6ad2c5121b3775472f3ba7e11"
+    },
+    {
+      "file": ".copilot-tracking/research/2026-11-30/health-claims-studio-research.md",
+      "status": "analyzed",
+      "keyFindings": "Latest iteration 2; F4-F13/C15-C24; source intent is not independent validation",
+      "sha256": "ed75ffb6d33376411cecaf4a3616e102a95e0348167ae4460e2693f93c13a664"
+    },
+    {
+      "file": "workshop/table2/health-claims-studio-lean-canvas.md",
+      "status": "retained-as-earlier-hypotheses",
+      "keyFindings": "Earlier framing and numeric targets; not current acceptance criteria",
+      "sha256": "b28bac5d1d466938aabeede3233062406975f5e27404be3bc1f54c24c6d442cb"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/leancanvas.md",
+      "status": "retained-as-derived-earlier-hypotheses",
+      "keyFindings": "Copy of older workshop canvas, not independent evidence",
+      "sha256": "ec713b0ffeb700e252e027a650a8e23b1f8b85ab068015db2255b1cdcf9860d7"
+    }
+  ],
+  "researchFindingDispositions": [
+    {
+      "findingId": "F4",
+      "disposition": "Incorporated",
+      "targets": [
+        "BG-001",
+        "FR-006",
+        "BR-006"
+      ]
+    },
+    {
+      "findingId": "F5",
+      "disposition": "Incorporated",
+      "targets": [
+        "Stakeholders",
+        "OQ-001"
+      ]
+    },
+    {
+      "findingId": "F6",
+      "disposition": "Incorporated",
+      "targets": [
+        "CON-003",
+        "Scope"
+      ]
+    },
+    {
+      "findingId": "F7",
+      "disposition": "Incorporated",
+      "targets": [
+        "BR-001",
+        "BR-002",
+        "BR-003",
+        "FR-003",
+        "FR-004",
+        "FR-005"
+      ]
+    },
+    {
+      "findingId": "F8",
+      "disposition": "Incorporated",
+      "targets": [
+        "AC-003",
+        "AC-004",
+        "AC-005",
+        "AC-006"
+      ]
+    },
+    {
+      "findingId": "F9",
+      "disposition": "Revised",
+      "targets": [
+        "Business Goals",
+        "DD-002"
+      ]
+    },
+    {
+      "findingId": "F10",
+      "disposition": "Retained-assumption",
+      "targets": [
+        "Assumptions",
+        "OQ-009"
+      ]
+    },
+    {
+      "findingId": "F11",
+      "disposition": "Incorporated",
+      "targets": [
+        "Executive Summary",
+        "BG-003"
+      ]
+    },
+    {
+      "findingId": "F12",
+      "disposition": "Retained-assumption",
+      "targets": [
+        "Business Context",
+        "OQ-009"
+      ]
+    },
+    {
+      "findingId": "F13",
+      "disposition": "Incorporated",
+      "targets": [
+        "FR-008",
+        "AC-010",
+        "OQ-005"
+      ]
+    }
+  ],
+  "outputLocationOverride": {
+    "source": "Live user request",
+    "requestedRoot": ".copilot-tracking/brd-sessions/",
+    "defaultDocumentRoot": "docs/project-planning/",
+    "rationale": "Explicit user output location overrides agent and template defaults"
+  },
+  "sourcePrecedence": [
+    "Live user instructions",
+    "Updated project-context.md",
+    "Latest iteration-2 research",
+    "Older canvas hypotheses"
+  ],
+  "nextActions": [
+    "Human review of the requested draft outline",
+    "Resolve stakeholder ownership when the user elects to do so; do not repeat the skipped question automatically",
+    "Provide approved synthetic policy/rate/clinical fixtures and expected outcomes",
+    "Agree outcome baselines, targets, timeframe, measurement sources and owners",
+    "Resolve billable units, service/SLA responsibilities and scope before seeking Discover exit"
+  ],
+  "qualityChecks": [
+    "Source paths resolved and research fingerprints checked",
+    "Canonical BRD structure adapted to concise Discover outline",
+    "Stable candidate IDs and explicit proposed priorities recorded",
+    "Human review checkboxes remain unchecked",
+    "Local document/state consistency checks passed",
+    "No Define/Govern approval, executed acceptance result or governed handoff claimed"
+  ],
+  "validation": {
+    "status": "local-artifact-checks-passed",
+    "kind": "Document/state consistency only; no application or acceptance execution",
+    "qualityReviewerRun": false,
+    "acceptanceCriteriaExecuted": false,
+    "humanReviewCompleted": false,
+    "checks": [
+      "JSON state parses and matches draft metadata",
+      "YAML frontmatter parses and required draft fields have expected types",
+      "Canonical section order and aligned Markdown table structure checked",
+      "Candidate ID counts, references and both seed-coverage matrices checked",
+      "All five source fingerprints match their intake versions",
+      "All ten research finding dispositions recorded",
+      "Required disclaimer retained verbatim and human approval left unchecked",
+      "User skip response and unresolved Discover ownership gate preserved"
+    ],
+    "markdownlint": {
+      "status": "not-run",
+      "reason": "CLI unavailable; no dependency installation performed for this draft. Formal Markdown lint and lifecycle quality review remain pending."
+    },
+    "verifiedAt": "2026-11-30T06:52:31Z"
+  },
+  "lifecycleGates": {
+    "Discover": {
+      "status": "not-passed",
+      "reasons": [
+        "Business sponsor/approver unassigned; user explicitly skipped identification",
+        "Actual stakeholder accountability and power/interest not validated",
+        "Outcome baseline, target, timeframe, owner and primary measurement source remain Open"
+      ],
+      "requestedDraftDelivered": true
+    },
+    "Define": {
+      "status": "not-entered",
+      "qualityReport": null
+    },
+    "Govern": {
+      "status": "not-entered",
+      "approvals": [],
+      "waivers": [],
+      "handoff": null
+    }
+  },
+  "candidateCounts": {
+    "businessGoals": 3,
+    "functionalRequirements": 8,
+    "acceptanceCriteria": 10,
+    "nonFunctionalRequirements": 3,
+    "constraints": 3,
+    "businessRules": 6,
+    "designDecisions": 4,
+    "openQuestions": 10
+  },
+  "traceability": {
+    "frToAc": {
+      "linked": 8,
+      "total": 8,
+      "percentage": 100
+    },
+    "frToBg": {
+      "linked": 8,
+      "total": 8,
+      "percentage": 100
+    },
+    "meaning": "Seed-link completeness, not approved requirements, test results or lifecycle gate approval"
+  },
+  "userPreferences": {
+    "detail-level": "concise",
+    "ownership-identification": "skip; preserve unassigned values",
+    "human-review": "required"
+  },
+  "brdId": "BRD-HEALTH-CLAIMS-STUDIO-001",
+  "draftSha256": "06dd6f3a359b77f65159feb4be7e2e08335499a66e6c7d91f098b8fede330310",
+  "noticeLog": [
+    {
+      "id": "brd-full-disclaimer",
+      "displayedAt": "2026-11-30T06:46:57Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md"
+    }
+  ]
+}
