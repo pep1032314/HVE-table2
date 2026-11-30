@@ -1,0 +1,35 @@
+{
+  "contract_version": "SYNTHETIC_DATA_OPERATION_V1",
+  "record_type": "preflight",
+  "operation_id": "health-claims-synthetic-cost-v1",
+  "record_revision": "r1",
+  "purpose": "Generate fictional workshop cost data and analysis; no real source records",
+  "mode": "new-output",
+  "source": {"reference": "workshop/table2/data/dataset-profile.md", "expected_digest": null, "tier": "sandbox"},
+  "decision_refs": {
+    "classification": {"decision_id": "HCS-DEC-CLS-0142", "revision_id": "r3", "owner_roles": ["data-owner"], "provenance_refs": ["workshop/table2/governance/health-claims-studio/decisions/HCS-DEC-CLS-0142-r3.md"], "artifact_digest": "sha256:a8a2263e42c6347fcf38460f6b8e9a4135c6fdefb44ac3d1012f37f94c0379ef", "review_state": "approved", "review_reasons": [], "applicability": "applicable", "status": "current"},
+    "protected_attributes": {"decision_id": "HCS-DEC-PAT-0087", "revision_id": "r2", "owner_roles": ["privacy-owner", "rai-fairness-owner", "domain-owner"], "provenance_refs": ["workshop/table2/governance/health-claims-studio/decisions/HCS-DEC-PAT-0087-r2.md"], "artifact_digest": "sha256:f6dd091287ad543edf047fcdc1ffaaa756939235399efcc67b11faa5dd3c9510", "review_state": "approved", "review_reasons": [], "applicability": "not-applicable", "status": "current"},
+    "subgroup_evaluation": {"decision_id": "HCS-DEC-SGE-0051", "revision_id": "r2", "owner_roles": ["rai-fairness-owner", "domain-owner"], "provenance_refs": ["workshop/table2/governance/health-claims-studio/decisions/HCS-DEC-SGE-0051-r2.md"], "artifact_digest": "sha256:7e333d3dd28623ac72f287c374c1bd8a7aaadbff7ca09577b619208a02687de5", "review_state": "approved", "review_reasons": [], "applicability": "applicable", "status": "current"},
+    "replacement_authority": {"decision_id": "HCS-DEC-RPL-0019", "revision_id": "r1", "owner_roles": ["data-owner"], "provenance_refs": ["workshop/table2/governance/health-claims-studio/decisions/HCS-DEC-RPL-0019-r1.md"], "artifact_digest": "sha256:80ece0512a133621e702587818bfd790b00ba1661604b2ae5c3679b0a15f11e0", "review_state": "approved", "review_reasons": [], "applicability": "not-applicable", "status": "current"}
+  },
+  "field_lineage": [
+    {"output_field": "assessed-claim.claim_id", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.measurement_arm", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.period_start", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.period_end", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.workflow", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.complexity_band", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.assessment_status", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.scenario", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "assessed-claim.quality_case", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "claim-cost-entry.claim_id", "source_or_generator_ref": "assessed-claim.claim_id", "disposition": "derived", "transformation_ref": "copy-claim-key"},
+    {"output_field": "claim-cost-entry.measurement_arm", "source_or_generator_ref": "assessed-claim.measurement_arm", "disposition": "derived", "transformation_ref": "copy-claim-key"},
+    {"output_field": "claim-cost-entry.component", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "claim-cost-entry.amount", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "claim-cost-entry.currency", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "claim-cost-entry.amount_basis", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null},
+    {"output_field": "claim-cost-entry.amount_status", "source_or_generator_ref": "fictional-generator", "disposition": "generated", "transformation_ref": null}
+  ],
+  "activated_subgroups": ["HCS-SG-complexity_band-low", "HCS-SG-complexity_band-medium", "HCS-SG-complexity_band-high"],
+  "gate": {"state": "passed", "reasons": []}
+}

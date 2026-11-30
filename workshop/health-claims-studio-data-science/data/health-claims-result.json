@@ -1,0 +1,148 @@
+{
+  "contract_version": "SYNTHETIC_DATA_OPERATION_V1",
+  "record_type": "result",
+  "operation_id": "health-claims-synthetic-cost-v1",
+  "record_revision": "result-r2",
+  "previous_result_revision": "result-r1",
+  "preflight_revision": "r1",
+  "mode": "new-output",
+  "source_reference": "workshop/table2/data/dataset-profile.md",
+  "observed_source_digest": "sha256:d09e17da2ed36661bc458d68b8d0aeca5d77795969794f1d9d507e18d35d8810",
+  "output_digest": "sha256:6a857224305c9386254137a1c73396c4f173e7b541f83406704f98a9b5f1219e",
+  "field_lineage": [
+    {
+      "output_field": "assessed-claim.claim_id",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.measurement_arm",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.period_start",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.period_end",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.workflow",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.complexity_band",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.assessment_status",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.scenario",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "assessed-claim.quality_case",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "claim-cost-entry.claim_id",
+      "source_or_generator_ref": "assessed-claim.claim_id",
+      "disposition": "derived",
+      "transformation_ref": "copy-claim-key"
+    },
+    {
+      "output_field": "claim-cost-entry.measurement_arm",
+      "source_or_generator_ref": "assessed-claim.measurement_arm",
+      "disposition": "derived",
+      "transformation_ref": "copy-claim-key"
+    },
+    {
+      "output_field": "claim-cost-entry.component",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "claim-cost-entry.amount",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "claim-cost-entry.currency",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "claim-cost-entry.amount_basis",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    },
+    {
+      "output_field": "claim-cost-entry.amount_status",
+      "source_or_generator_ref": "fictional-generator",
+      "disposition": "generated",
+      "transformation_ref": null
+    }
+  ],
+  "subgroup_results": [
+    {
+      "reference": "HCS-SG-complexity_band-low",
+      "state": "passed",
+      "reason_categories": []
+    },
+    {
+      "reference": "HCS-SG-complexity_band-medium",
+      "state": "passed",
+      "reason_categories": []
+    },
+    {
+      "reference": "HCS-SG-complexity_band-high",
+      "state": "passed",
+      "reason_categories": []
+    }
+  ],
+  "validation_evidence": [
+    {
+      "reference": "analysis.ipynb",
+      "state": "passed",
+      "reason_categories": []
+    },
+    {
+      "reference": "maximum-boundary-fixture",
+      "state": "not-measured",
+      "reason_categories": [
+        "disclosure-scan-blocked"
+      ]
+    }
+  ],
+  "commit": {
+    "state": "committed",
+    "target_digest": "sha256:6a857224305c9386254137a1c73396c4f173e7b541f83406704f98a9b5f1219e",
+    "predecessor_ref": "health-claims-result-pending.json",
+    "predecessor_digest": "sha256:8699f2a63b366ea14278825b7b2406748a0b13a07a16f577e3cc9acdbdc14bba",
+    "evidence_state": "committed-new-output"
+  }
+}
