@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Assessment report: lo-fi wireframe sketch</title>
+<desc id="d">Lo-fi sketch of the Assessment report surface for Health Claims Studio. Evidence label: Assumed. Illustrative placeholder content on synthetic claims only. Annotations list the basis and open questions.</desc>
+<rect width="1280" height="820" fill="#ffffff"/>
+<rect x="0" y="0" width="1280" height="40" rx="0" fill="#f1f1f1" stroke="#c4c4c4" stroke-width="1"/>
+<text x="16" y="17" font-size="11.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">LO-FI SKETCH  |  Evidence: Assumed (design inference, not user-validated)  |  Date: 2026-11-30  |  Status: draft for human review</text>
+<text x="16" y="33" font-size="11.5" font-weight="normal" fill="#595959" text-anchor="start">Basis: project-context s15 (Claims Assessment Report); R8, R10; T4; PRD CFR-007, CCON-002  |  Placeholder content on synthetic claims only. No real claims, policy, or clinical data.</text>
+<rect x="0" y="40" width="1280" height="48" rx="0" fill="#fafafa" stroke="#c4c4c4" stroke-width="1"/>
+<text x="16" y="70" font-size="16" font-weight="bold" fill="#1f1f1f" text-anchor="start">ThaiDoc AI  |  Health Claims Studio</text>
+<rect x="1010" y="52" width="254" height="24" rx="12" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="1137.0" y="68.5" font-size="12" font-weight="normal" fill="#1f1f1f" text-anchor="middle">DEMO: simulated approval only</text>
+<rect x="0" y="88" width="200" height="732" rx="0" fill="#fafafa" stroke="#c4c4c4" stroke-width="1"/>
+<text x="20" y="130" font-size="12.5" font-weight="normal" fill="#3a3a3a" text-anchor="start">Claims queue</text>
+<text x="20" y="174" font-size="12.5" font-weight="normal" fill="#3a3a3a" text-anchor="start">Claims intake</text>
+<text x="20" y="218" font-size="12.5" font-weight="normal" fill="#3a3a3a" text-anchor="start">Assessment workbench</text>
+<text x="20" y="262" font-size="12.5" font-weight="normal" fill="#3a3a3a" text-anchor="start">Exception workbench</text>
+<rect x="8" y="284" width="184" height="34" rx="4" fill="#e0e0e0" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="20" y="306" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Assessment report</text>
+<text x="20" y="350" font-size="12.5" font-weight="normal" fill="#3a3a3a" text-anchor="start">Operations dashboard</text>
+<text x="16" y="806" font-size="11" font-weight="normal" fill="#595959" text-anchor="start" font-style="italic">Navigation region</text>
+<rect x="216" y="100" width="780" height="700" rx="0" fill="#ffffff" stroke="#c4c4c4" stroke-width="1"/>
+<text x="984" y="116" font-size="11" font-weight="normal" fill="#595959" text-anchor="end" font-style="italic">Main region</text>
+<text x="232" y="132" font-size="20" font-weight="bold" fill="#1f1f1f" text-anchor="start">Claims assessment report</text>
+<text x="232" y="154" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">CLM-SYN-001  |  Cashless inpatient discharge  |  Synthetic</text>
+<rect x="232" y="170" width="750" height="70" rx="4" fill="#ffffff" stroke="#4d4d4d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="246" y="196" font-size="16" font-weight="bold" fill="#1f1f1f" text-anchor="start">Decision status: Simulated approval (demo)</text>
+<text x="246" y="220" font-size="12" font-weight="normal" fill="#595959" text-anchor="start">No payment executed. No live approval authority is established. An escalated claim shows its unresolved items here instead.</text>
+<text x="232" y="268" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="start">Assessed charges</text>
+<rect x="232" y="278" width="750" height="28" rx="0" fill="#ececec" stroke="#bdbdbd" stroke-width="1"/>
+<text x="240" y="297" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Item</text>
+<text x="392" y="297" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Billed</text>
+<text x="472" y="297" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Eligible</text>
+<text x="562" y="297" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Rule and version</text>
+<text x="752" y="297" font-size="12.5" font-weight="bold" fill="#1f1f1f" text-anchor="start">Source evidence</text>
+<rect x="232" y="306" width="750" height="30" rx="0" fill="none" stroke="#d4d4d4" stroke-width="1"/>
+<text x="240" y="326" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[Line item 1]</text>
+<text x="392" y="326" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="472" y="326" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="562" y="326" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[rule, version]</text>
+<text x="752" y="326" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[document, page]  ↗</text>
+<rect x="232" y="336" width="750" height="30" rx="0" fill="none" stroke="#d4d4d4" stroke-width="1"/>
+<text x="240" y="356" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[Line item 2]</text>
+<text x="392" y="356" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="472" y="356" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="562" y="356" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[rule, version]</text>
+<text x="752" y="356" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[document, page]  ↗</text>
+<rect x="232" y="366" width="750" height="30" rx="0" fill="none" stroke="#d4d4d4" stroke-width="1"/>
+<text x="240" y="386" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[Line item 3]</text>
+<text x="392" y="386" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="472" y="386" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="562" y="386" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[rule, version]</text>
+<text x="752" y="386" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[document, page]  ↗</text>
+<rect x="232" y="396" width="750" height="30" rx="0" fill="none" stroke="#d4d4d4" stroke-width="1"/>
+<text x="240" y="416" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[Line item 4]</text>
+<text x="392" y="416" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="472" y="416" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[amount]</text>
+<text x="562" y="416" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[rule, version]</text>
+<text x="752" y="416" font-size="12.5" font-weight="normal" fill="#595959" text-anchor="start">[document, page]  ↗</text>
+<text x="232" y="460" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="start">Totals and liability</text>
+<rect x="232" y="472" width="178" height="58" rx="4" fill="none" stroke="#4d4d4d" stroke-width="1.2"/>
+<text x="244" y="494" font-size="12" font-weight="normal" fill="#595959" text-anchor="start">Billed total</text>
+<text x="244" y="519" font-size="15" font-weight="bold" fill="#1f1f1f" text-anchor="start">[amount]</text>
+<rect x="422" y="472" width="178" height="58" rx="4" fill="none" stroke="#4d4d4d" stroke-width="1.2"/>
+<text x="434" y="494" font-size="12" font-weight="normal" fill="#595959" text-anchor="start">Eligible total</text>
+<text x="434" y="519" font-size="15" font-weight="bold" fill="#1f1f1f" text-anchor="start">[amount]</text>
+<rect x="612" y="472" width="178" height="58" rx="4" fill="none" stroke="#4d4d4d" stroke-width="1.2"/>
+<text x="624" y="494" font-size="12" font-weight="normal" fill="#595959" text-anchor="start">Insurer liability</text>
+<text x="624" y="519" font-size="15" font-weight="bold" fill="#1f1f1f" text-anchor="start">[amount]</text>
+<rect x="802" y="472" width="178" height="58" rx="4" fill="none" stroke="#4d4d4d" stroke-width="1.2"/>
+<text x="814" y="494" font-size="12" font-weight="normal" fill="#595959" text-anchor="start">Patient liability</text>
+<text x="814" y="519" font-size="15" font-weight="bold" fill="#1f1f1f" text-anchor="start">[amount]</text>
+<text x="232" y="566" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="start">Review history</text>
+<rect x="232" y="576" width="750" height="126" rx="4" fill="none" stroke="#4d4d4d" stroke-width="1.2"/>
+<text x="246" y="600" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[timestamp]  System: assessment prepared; rule versions [list]</text>
+<text x="246" y="625" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[timestamp]  Authority check: [result]</text>
+<text x="246" y="650" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[timestamp]  [Role]: [human decision on adverse or complex finding, reason]</text>
+<text x="246" y="675" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">[timestamp]  System: simulated decision status set</text>
+<rect x="232" y="730" width="140" height="32" rx="4" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="302.0" y="750.5" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Export report</text>
+<rect x="386" y="730" width="150" height="32" rx="4" fill="#ffffff" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="461.0" y="750.5" font-size="12.5" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Return to queue</text>
+<circle cx="232" cy="170" r="11" fill="#9a4a05"/>
+<text x="232" y="174.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="982" cy="278" r="11" fill="#9a4a05"/>
+<text x="982" y="282.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="982" cy="472" r="11" fill="#9a4a05"/>
+<text x="982" y="476.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="982" cy="576" r="11" fill="#9a4a05"/>
+<text x="982" y="580.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="232" cy="730" r="11" fill="#9a4a05"/>
+<text x="232" y="734.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="1012" y="100" width="252" height="700" rx="0" fill="#fffaf2" stroke="#d9c08f" stroke-width="1"/>
+<text x="1026" y="124" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="start">Annotations</text>
+<circle cx="1034" cy="144" r="11" fill="#9a4a05"/>
+<text x="1034" y="148.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="1052" y="148" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Decision status says</text>
+<text x="1052" y="163" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">simulated and that no payment</text>
+<text x="1052" y="178" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">or live authority exists.</text>
+<text x="1052" y="193" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Basis: R10, T4, PRD CCON-002.</text>
+<circle cx="1034" cy="217" r="11" fill="#9a4a05"/>
+<text x="1034" y="221.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="1052" y="221" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Each assessed charge shows</text>
+<text x="1052" y="236" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">its eligible amount, rule</text>
+<text x="1052" y="251" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">version, and source evidence.</text>
+<text x="1052" y="266" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Basis: R8, CFR-007.</text>
+<circle cx="1034" cy="290" r="11" fill="#9a4a05"/>
+<text x="1034" y="294.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1052" y="294" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Totals and the insurer and</text>
+<text x="1052" y="309" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">patient split come from the</text>
+<text x="1052" y="324" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">calculation, not generated</text>
+<text x="1052" y="339" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">text. Basis: R5, s7 OP06.</text>
+<text x="1052" y="354" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Figures an insurer needs are</text>
+<text x="1052" y="369" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">open: Q4.</text>
+<circle cx="1034" cy="393" r="11" fill="#9a4a05"/>
+<text x="1034" y="397.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1052" y="397" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Review history lists human</text>
+<text x="1052" y="412" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">decisions on adverse or</text>
+<text x="1052" y="427" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">complex findings. Sign-off</text>
+<text x="1052" y="442" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">form is open: Q5.</text>
+<circle cx="1034" cy="466" r="11" fill="#9a4a05"/>
+<text x="1034" y="470.5" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1052" y="470" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">Export format, recipients,</text>
+<text x="1052" y="485" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">and Thai output needs are</text>
+<text x="1052" y="500" font-size="11.5" font-weight="normal" fill="#1f1f1f" text-anchor="start">unknown: Q7.</text>
+<text x="1026" y="788" font-size="11" font-weight="normal" fill="#595959" text-anchor="start" font-style="italic">Complementary region</text>
+</svg>
