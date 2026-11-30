@@ -1,0 +1,85 @@
+{
+  "projectSlug": "health-claims-studio",
+  "securityPlanFile": ".copilot-tracking/security-plans/health-claims-studio/health-claims-studio-security-plan.md",
+  "currentPhase": 1,
+  "entryMode": "from-prd",
+  "disclaimerShownAt": "2026-11-30T07:24:58Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-11-30T07:24:58Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#security-planning",
+      "details": { "phase": 1 }
+    },
+    {
+      "noticeType": "framework-attribution",
+      "shownAt": "2026-11-30T07:24:58Z",
+      "source": ".github/agents/security/security-planner.agent.md",
+      "details": { "text": "OWASP ASVS • OWASP Top 10 • NIST SSDF" }
+    }
+  ],
+  "phaseGates": {
+    "phase1": { "gate": "hard", "confirmedAt": null },
+    "phase2": { "gate": "summary-and-advance" },
+    "phase3": { "gate": "summary-and-advance" },
+    "phase4": { "gate": "hard", "confirmedAt": null },
+    "phase5": { "gate": "summary-and-advance" },
+    "phase6": { "gate": "hard", "confirmedAt": null }
+  },
+  "bucketsCompleted": [],
+  "standardsMapped": [],
+  "riskSurfaceStarted": false,
+  "handoffGenerated": { "ado": false, "github": false },
+  "context": {
+    "techStack": [
+      "Candidate (unselected): Azure Static Web Apps or App Service (Studio web app)",
+      "Candidate: Azure Container Apps or App Service (Claims Service Gateway API)",
+      "Candidate: Durable Functions or container-hosted workflow (orchestrator)",
+      "Candidate: Azure AI Document Intelligence (Thai OCR/layout)",
+      "Candidate: Azure OpenAI in Foundry Models (normalization, drafting)",
+      "Candidate (optional): Foundry IQ knowledge base (policy/clinical retrieval)",
+      "Candidate: Azure Database for PostgreSQL Flexible Server or Azure SQL Database",
+      "Candidate: Azure Blob Storage (immutable evidence)",
+      "Candidate: Microsoft Entra ID, Managed Identity, Azure Key Vault",
+      "Candidate: Azure Monitor / Application Insights (OpenTelemetry)",
+      "Post-MVP: Marketplace SaaS fulfillment (landing page, webhook)",
+      "Post-MVP optional: Microsoft 365 Copilot declarative agent with API plugin"
+    ],
+    "deploymentModel": "cloud-native (proposed Azure PaaS; region, tenancy and subscription unconfirmed)",
+    "dataClassification": "MVP: synthetic/public only. Target design class: restricted (T3 Highly Confidential) - Special-category health data, Identifiable PII, Account/Financial (unconfirmed)",
+    "complianceTargets": [
+      "Unvalidated candidates from project context: Thai PDPA (sensitive health data), OIC requirements, third-party/outsourcing requirements",
+      "Microsoft Marketplace and Microsoft 365 Store certification policies (post-MVP)"
+    ]
+  },
+  "referencesProcessed": [
+    { "filePath": ".copilot-tracking/prd-sessions/health-claims-studio-prd.md", "type": "prd", "processedInPhase": 1, "sourceDescription": "PRD-HEALTH-CLAIMS-STUDIO-001 v0.1.0 Build-stage draft (unapproved); candidate awaiting user confirmation", "status": "pending" },
+    { "filePath": ".copilot-tracking/brd-sessions/health-claims-studio-brd.md", "type": "brd", "processedInPhase": 1, "sourceDescription": "BRD Discover draft (unapproved); candidate awaiting user confirmation", "status": "pending" },
+    { "filePath": ".copilot-tracking/details/2026-11-30/health-claims-studio-architecture-notes.md", "type": "security-plan", "processedInPhase": 1, "sourceDescription": "Solution draft: architecture notes with phases P01-P06; candidate awaiting user confirmation", "status": "pending" },
+    { "filePath": ".copilot-tracking/details/2026-11-30/health-claims-studio-architecture-design-plan.md", "type": "security-plan", "processedInPhase": 1, "sourceDescription": "Solution draft: components C1-C15, diagrams, lineage model; candidate awaiting user confirmation", "status": "pending" },
+    { "filePath": ".copilot-tracking/reviews/architecture/2026-11-30/health-claims-studio-architecture-review.md", "type": "security-plan", "processedInPhase": 1, "sourceDescription": "Architecture Review Record with security escalations; candidate awaiting user confirmation", "status": "pending" },
+    { "filePath": ".copilot-tracking/research/2026-11-30/health-claims-studio-session-context.md", "type": "standard", "processedInPhase": 1, "sourceDescription": "Session context: evidence boundary and output roots", "status": "processed" }
+  ],
+  "nextActions": [
+    "Confirm source artifacts and P01-P06 phase basis (no implementation plan under .copilot-tracking/plans/)",
+    "Capture user's own description of worst-case outcomes and current concerns",
+    "Confirm review horizon: workshop demo only vs production-pilot readiness",
+    "Confirm deployment ownership, subscription/landing zone and CI/CD platform",
+    "Confirm backlog target (GitHub, ADO, or markdown-only) and diagram style",
+    "Confirm preliminary bucket classification",
+    "Recommend RAI Planner (from-security-plan) after security planning completes",
+    "Recommend Privacy Planner for PDPA/health-data handling (not a security-plan substitute)"
+  ],
+  "userPreferences": { "autonomyTier": "partial", "diagramStyle": "mermaid" },
+  "raiEnabled": true,
+  "raiScope": "delegated",
+  "raiTier": "comprehensive",
+  "raiRecommendationShown": false,
+  "raiPlannerDispatched": false,
+  "aiComponents": [
+    "llm-api",
+    "document-intelligence-ocr",
+    "rag-pipeline",
+    "copilot-declarative-agent (post-MVP, optional)"
+  ]
+}
