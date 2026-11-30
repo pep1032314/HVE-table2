@@ -1,0 +1,350 @@
+{
+  "prdFile": ".copilot-tracking/prd-sessions/health-claims-studio-prd.md",
+  "prdId": "PRD-HEALTH-CLAIMS-STUDIO-001",
+  "lastAccessed": "2026-11-30T07:02:53Z",
+  "currentPhase": "Build",
+  "lifecycleStatus": "draft",
+  "version": "0.1.0",
+  "sessionName": "health-claims-studio",
+  "sessionContext": ".copilot-tracking/research/2026-11-30/health-claims-studio-session-context.md",
+  "outputMode": "concise-product-requirements-outline",
+  "disclaimerShownAt": "2026-11-30T06:57:11Z",
+  "phaseSkillsLoaded": [
+    "prd-author#assess",
+    "prd-author#discover",
+    "prd-author#create",
+    "prd-author#build"
+  ],
+  "sourceBrdHandoff": null,
+  "sourceBrdDraft": ".copilot-tracking/brd-sessions/health-claims-studio-brd.md",
+  "sourceBrdState": ".copilot-tracking/brd-sessions/health-claims-studio.state.json",
+  "sourceBrdStatus": "draft",
+  "feasibilityHandoff": null,
+  "questionsAsked": [],
+  "answeredQuestions": {},
+  "inheritedUserDirections": [
+    {
+      "direction": "skip sponsor/BRD approver identification",
+      "source": "Earlier live user reply and BRD session state",
+      "effect": "Leave ownership unassigned; do not repeat the question or infer approval"
+    }
+  ],
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/2026-11-30/health-claims-studio-session-context.md",
+      "sha256": "df8b79541de178574fd4880e2c23b19cf40108bc5fbdb42c3c684ce2f3fb703d",
+      "status": "analyzed",
+      "keyFindings": "Session, evidence boundary, output roots; stale strategy/phase wording does not override current requests"
+    },
+    {
+      "file": "workshop/table2/project-context.md",
+      "sha256": "64a3758496f189b5e1fb17c524d2b607b7933cf6ad2c5121b3775472f3ba7e11",
+      "status": "analyzed",
+      "keyFindings": "Leading current strategy; synthetic representative scope and source-directed guardrails"
+    },
+    {
+      "file": ".copilot-tracking/research/2026-11-30/health-claims-studio-research.md",
+      "sha256": "ed75ffb6d33376411cecaf4a3616e102a95e0348167ae4460e2693f93c13a664",
+      "status": "analyzed",
+      "keyFindings": "Latest iteration 2, F4-F13/C15-C24; no independent validation"
+    },
+    {
+      "file": ".copilot-tracking/brd-sessions/health-claims-studio-brd.md",
+      "sha256": "06dd6f3a359b77f65159feb4be7e2e08335499a66e6c7d91f098b8fede330310",
+      "status": "analyzed",
+      "keyFindings": "Available unapproved BRD outline; draft goals/requirements and unresolved business decisions"
+    },
+    {
+      "file": ".copilot-tracking/brd-sessions/health-claims-studio.state.json",
+      "sha256": "10bba61e2da427e712328b14ae4c15d4be32cf4579e7dc99a87a9c0bfdb87636",
+      "status": "analyzed",
+      "keyFindings": "Discover draft; ownership skip and absent governed handoff"
+    },
+    {
+      "file": "workshop/table2/health-claims-studio-lean-canvas.md",
+      "sha256": "b28bac5d1d466938aabeede3233062406975f5e27404be3bc1f54c24c6d442cb",
+      "status": "analyzed",
+      "keyFindings": "Older hypotheses and targets, not current acceptance criteria"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/leancanvas.md",
+      "sha256": "ec713b0ffeb700e252e027a650a8e23b1f8b85ab068015db2255b1cdcf9860d7",
+      "status": "analyzed",
+      "keyFindings": "Derived older canvas, not independent corroboration"
+    }
+  ],
+  "requirementIdPrefixes": {
+    "fr": "CFR",
+    "ac": "AC",
+    "nfr": "CNFR",
+    "con": "CCON",
+    "goal": "GOAL"
+  },
+  "finalRequirementAcceptance": false,
+  "candidateCounts": {
+    "productGoals": 3,
+    "functionalRequirements": 10,
+    "acceptanceCriteria": 17,
+    "nonFunctionalRequirements": 7,
+    "constraints": 3,
+    "designDecisions": 5,
+    "openQuestions": 11
+  },
+  "researchFindingDispositions": [
+    {
+      "findingId": "F4",
+      "disposition": "Incorporated",
+      "targets": [
+        "GOAL-001",
+        "GOAL-003",
+        "Success Metrics"
+      ]
+    },
+    {
+      "findingId": "F5",
+      "disposition": "Incorporated",
+      "targets": [
+        "Users and Personas"
+      ]
+    },
+    {
+      "findingId": "F6",
+      "disposition": "Incorporated",
+      "targets": [
+        "MVP and Release Framing",
+        "CCON-003"
+      ]
+    },
+    {
+      "findingId": "F7",
+      "disposition": "Incorporated",
+      "targets": [
+        "CFR-005",
+        "CFR-006",
+        "Data and AI Guardrails"
+      ]
+    },
+    {
+      "findingId": "F8",
+      "disposition": "Incorporated",
+      "targets": [
+        "Acceptance Criteria",
+        "CFR-010"
+      ]
+    },
+    {
+      "findingId": "F9",
+      "disposition": "Revised",
+      "targets": [
+        "Success Metrics"
+      ]
+    },
+    {
+      "findingId": "F10",
+      "disposition": "Retained-assumption",
+      "targets": [
+        "Key Assumptions and Dependencies"
+      ]
+    },
+    {
+      "findingId": "F11",
+      "disposition": "Incorporated",
+      "targets": [
+        "Executive Summary"
+      ]
+    },
+    {
+      "findingId": "F12",
+      "disposition": "Retained-assumption",
+      "targets": [
+        "Key Assumptions and Dependencies"
+      ]
+    },
+    {
+      "findingId": "F13",
+      "disposition": "Incorporated",
+      "targets": [
+        "OQ-005",
+        "Success Metrics"
+      ]
+    }
+  ],
+  "brdRequirementDispositions": [
+    {
+      "source": "FR-001",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-001",
+        "CFR-003"
+      ]
+    },
+    {
+      "source": "FR-002",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-004"
+      ]
+    },
+    {
+      "source": "FR-003",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-005"
+      ]
+    },
+    {
+      "source": "FR-004",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-006"
+      ]
+    },
+    {
+      "source": "FR-005",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-007",
+        "CFR-003"
+      ]
+    },
+    {
+      "source": "FR-006",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-008"
+      ]
+    },
+    {
+      "source": "FR-007",
+      "status": "draft-source-incorporated",
+      "targets": [
+        "CFR-009"
+      ]
+    },
+    {
+      "source": "FR-008",
+      "status": "retained-open-business-decision",
+      "targets": [
+        "OQ-005"
+      ],
+      "rationale": "No billing implementation in representative demonstration"
+    }
+  ],
+  "artifactLocationOverride": {
+    "source": "Live user request",
+    "requestedRoot": ".copilot-tracking/prd-sessions/",
+    "defaultDocumentRoot": "docs/project-planning/"
+  },
+  "upstreamHandoffAssessment": {
+    "brdHandoffFound": false,
+    "feasibilityHandoffFound": false,
+    "interpretation": "BRD used as available draft evidence only; no signed-off authority, waiver, accepted requirements or formal payload ingestion is claimed"
+  },
+  "qualityChecks": [
+    "Unique session and latest research resolved",
+    "All seven input fingerprints verified before drafting",
+    "Candidate prefixes keep final acceptance pending",
+    "Human review and source BRD approval remain unclaimed",
+    "Local artifact consistency checks passed; no acceptance execution or formal approval claimed"
+  ],
+  "validation": {
+    "status": "local-artifact-checks-passed",
+    "qualityReviewerRun": false,
+    "humanReviewCompleted": false,
+    "acceptanceCriteriaExecuted": false,
+    "applicationTestsRun": false,
+    "verifiedAt": "2026-11-30T07:02:53Z",
+    "checks": [
+      "JSON state parses and matches draft/candidate metadata",
+      "YAML frontmatter parses and required fields are consistent",
+      "Canonical section order, journeys, scope and operational-readiness content checked",
+      "Candidate counts and identifiers match the state",
+      "All ten functional candidates link to acceptance checks and product goals",
+      "All ten research findings and eight upstream BRD candidates have dispositions",
+      "All seven input files retain their verified fingerprints",
+      "Required PRD disclaimer and unchecked human review retained",
+      "Telemetry acceptance pointers, supporting guidance and inherited ownership skip preserved"
+    ],
+    "markdownlint": {
+      "status": "not-run",
+      "reason": "CLI unavailable; no dependency installation performed for this draft. Formal Markdown lint and lifecycle quality review remain pending."
+    }
+  },
+  "lifecycleGates": {
+    "Assess": {
+      "status": "context-sufficient-for-draft",
+      "evidence": "Named product, explicit scope and users, readable research and draft BRD; no formal upstream handoff supplied"
+    },
+    "Discover": {
+      "status": "bounded-draft-context-recorded",
+      "evidence": "Target users, proposed jobs, candidate success metrics and non-goals recorded; unvalidated user needs remain explicit"
+    },
+    "Create": {
+      "status": "draft-pair-created",
+      "evidence": "Requested draft and state written together under the user-selected root"
+    },
+    "Build": {
+      "status": "in-progress",
+      "openItems": [
+        "User validation and accepted scope/requirements",
+        "Approved fixtures, policies/rates/clinical sources and expected outcomes",
+        "Metric baselines/targets/windows/owners and quantitative NFRs",
+        "Accessibility target and participant needs",
+        "Authority, service units and commercial responsibilities"
+      ],
+      "requestedOutlineDelivered": true
+    },
+    "Integrate": {
+      "status": "not-entered-as-formal-phase"
+    },
+    "Validate": {
+      "status": "not-entered",
+      "qualityReport": null
+    },
+    "Finalize": {
+      "status": "not-entered",
+      "approvalDate": null,
+      "waivers": [],
+      "handoff": null
+    }
+  },
+  "traceability": {
+    "candidateToAcceptance": {
+      "linked": 10,
+      "total": 10,
+      "percentage": 100
+    },
+    "candidateToGoal": {
+      "linked": 10,
+      "total": 10,
+      "percentage": 100
+    },
+    "meaning": "Seed-link completeness only, not acceptance or test results"
+  },
+  "nextActions": [
+    "Human review of the requested outline",
+    "Validate proposed user journeys/access needs and first-slice scope",
+    "Supply approved synthetic fixtures and policy/rate/clinical/authority rules",
+    "Resolve measurable outcome and quality thresholds without importing legacy targets",
+    "Continue Build when requested; do not activate tracker, implementation or publication workflows"
+  ],
+  "userPreferences": {
+    "detail-level": "concise",
+    "ownership-identification": "preserve earlier skip",
+    "human-review": "required"
+  },
+  "noticeLog": [
+    {
+      "id": "prd-full-disclaimer",
+      "displayedAt": "2026-11-30T06:57:11Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md"
+    }
+  ],
+  "supportingGuidance": [
+    ".github/skills/shared/telemetry-foundations/SKILL.md",
+    ".github/skills/shared/telemetry-foundations/references/pii-denylist.md",
+    ".github/instructions/shared/telemetry-overlay.instructions.md"
+  ],
+  "draftSha256": "aa070eb5dfa3185179b9afc0a4ea355824c2d1c435b5268002ce92284343340e",
+  "sourceBrdApprovalInherited": false
+}
